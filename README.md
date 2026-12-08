@@ -6,11 +6,11 @@ Official portfolio website for Favour Ekop.
 
 ## Built with
 
-- **HTML5** — page structure, semantic content and metadata
-- **CSS3** — responsive layout, themes, animations and visual styling
-- **JavaScript (Vanilla)** — theme persistence, navigation, project interactions, updates CRUD and contact form behaviour
+- **HTML5** — semantic page structure and metadata
+- **CSS3** — responsive layouts, colour themes, animations and visual styling
+- **JavaScript** — interactive features, theme persistence, navigation, portfolio updates and contact form behaviour
 
-The source is intentionally separated into language-specific files so GitHub can identify the technologies accurately:
+## Source files
 
 - `index.html`
 - `styles.css`
@@ -18,12 +18,12 @@ The source is intentionally separated into language-specific files so GitHub can
 
 ## Run locally
 
-Open `index.html` in a browser, or serve the repository root with any static web server.
+Open `index.html` in a browser, or serve the repository root with a static web server.
 
 ## Deployment
 
-The production site is hosted at the official URL above. The canonical URL is configured without tracking parameters.
+The official production website is:
 
-## Note on GitHub language statistics
+https://favour-ekop-portfolio.vercel.app
 
-GitHub's language breakdown measures source files in this repository. Technologies mentioned in portfolio project descriptions (for example, OrPath or SYNTAX IDE) are not counted as languages here unless their source code is part of this repository.
+The website's canonical address uses this clean URL without tracking parameters.
