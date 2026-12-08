@@ -1,3 +1,20 @@
+// Keep the public portfolio URL clean: remove tracking parameters and anchor fragments.
+(function cleanPortfolioUrl(){
+  if (window.location.search || window.location.hash) {
+    window.history.replaceState(null, '', window.location.pathname);
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    const targetId = decodeURIComponent(link.getAttribute('href').slice(1));
+    const target = document.getElementById(targetId);
+    if (!target) return;
+    event.preventDefault();
+    window.history.replaceState(null, '', window.location.pathname);
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+})();
+
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const themes=['white','black','forest','ocean','violet','sunset','rose'];
 function setTheme(t){if(!themes.includes(t))t='forest';document.documentElement.dataset.theme=t;try{localStorage.setItem('favour-theme',t)}catch{};$$('[data-theme-choice]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.themeChoice===t)))}
